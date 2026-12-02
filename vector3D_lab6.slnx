@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="vector3D_app/vector3D_app.vcxproj" />
+  <Project Path="vector3D_dll/vector3D_dll.vcxproj" />
+</Solution>
